@@ -18,7 +18,7 @@ git commit -am "…" && git push   # GitHub Pages republie en ~1 min
 ```
 
 `en/index.html` a `<base href="../">` : tout chemin relatif se résout à la racine.
-Jekyll ne publie pas `_src/` (dossier en `_`).
+`.nojekyll` : GitHub Pages sert les fichiers tels quels (sinon Jekyll masque tout fichier commençant par `_`, dont les logos `_*.png`). `_src/` est donc public aussi (gabarit, rien de secret).
 
 ## Langue
 
