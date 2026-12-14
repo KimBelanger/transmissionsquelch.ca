@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="100px" height="86px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 26.28 22.51"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#EA3438;stroke-width:0.76;stroke-miterlimit:4}
+    .fil0 {fill:none;fill-rule:nonzero}
+    .fil1 {fill:#EA3438;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Principal">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="Point-i">
+   <path class="fil0 str0" d="M4.19 22.24c-5.02,-4.95 -5.09,-13.03 -0.14,-18.05 4.94,-5.02 13.02,-5.09 18.04,-0.14 5.03,4.94 5.09,13.02 0.15,18.04"/>
+   <path class="fil0 str0" d="M6.91 19.47c-3.49,-3.44 -3.54,-9.06 -0.1,-12.56 3.44,-3.49 9.07,-3.53 12.56,-0.09 3.49,3.43 3.54,9.05 0.1,12.55"/>
+   <path class="fil1" d="M15.56 12.97c-0.01,1.35 -1.12,2.43 -2.47,2.41 -1.35,-0.02 -2.43,-1.13 -2.41,-2.47 0.01,-1.35 1.12,-2.43 2.47,-2.42 1.35,0.02 2.43,1.13 2.41,2.48z"/>
+  </g>
+ </g>
+</svg>
